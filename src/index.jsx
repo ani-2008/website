@@ -3,7 +3,7 @@ import "./index.css";
 import { render } from "solid-js/web";
 import "solid-devtools";
 
-import Home from "./Home";
+import Home from "./routes/Home";
 
 const root = document.getElementById("root");
 
