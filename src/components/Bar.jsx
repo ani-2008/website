@@ -1,4 +1,4 @@
-import { createSignal, For } from "solid-js";
+import { createSignal } from "solid-js";
 import { useLocation } from "@solidjs/router";
 
 export default function Bar() {
@@ -31,7 +31,6 @@ export default function Bar() {
                 </a>
               );
             })}
-            ;
           </div>
         </div>
       </nav>
