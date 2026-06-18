@@ -11,7 +11,7 @@ export default function Bar() {
   const location = useLocation();
   return (
     <>
-      <nav class="fixed flex gap-6 top-0 left-0 right-0 z-50 p-5 bg-[#000000]">
+      <nav class="fixed flex gap-6 top-0 left-0 right-0 z-50 p-5 px-10 bg-[#000000]">
         <div class="flex gap-100 justify-between items-center">
           <a href="/" class="text-3xl text-[#069e9e]">
             BITABYTE
