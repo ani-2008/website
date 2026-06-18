@@ -1,5 +1,9 @@
 import { createSignal } from "solid-js";
-import { FaBrandsGithub, FaBrandsXTwitter, FaBrandsDiscord } from "solid-icons/fa";
+import {
+  FaBrandsGithub,
+  FaBrandsXTwitter,
+  FaBrandsDiscord,
+} from "solid-icons/fa";
 import Bar from "../components/Bar";
 
 export default function Contacts() {
@@ -50,26 +54,25 @@ export default function Contacts() {
               </div>
             </a>
           </div>
-          </div>
-            <div class="group">
-              <a
-                href="https://discord.com/users/1131197299297636404"
-                target="_blank"
-                rel="noreferrer"
-                class="flex items-center gap-4 p-4 w-1/2 rounded-xl bg-[#333636] border border-white/10 hover:border-[#068a8a]"
-              >
-              <div class="flex items-center justify-center">
-                <FaBrandsDiscord size={64} />
-              </div>
-              <div class="">
-                <h3 class="text-3xl text-white group-hover:text-sky-500 transition-colors">
-                  Discord 
-                </h3>
-                <p class="text-sm text-white/50">@_bitabyte_</p>
-              </div>
-            </a>
-          </div>
-
+        </div>
+        <div class="group">
+          <a
+            href="https://discord.com/users/1131197299297636404"
+            target="_blank"
+            rel="noreferrer"
+            class="flex items-center gap-4 p-4 w-1/2 rounded-xl bg-[#333636] border border-white/10 hover:border-[#068a8a]"
+          >
+            <div class="flex items-center justify-center">
+              <FaBrandsDiscord size={64} />
+            </div>
+            <div class="">
+              <h3 class="text-3xl text-white group-hover:text-sky-500 transition-colors">
+                Discord
+              </h3>
+              <p class="text-sm text-white/50">@_bitabyte_</p>
+            </div>
+          </a>
+        </div>
       </div>
     </main>
   );
