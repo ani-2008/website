@@ -23,7 +23,7 @@ export default function Contacts() {
               href="https://github.com/ani-2008"
               target="_blank"
               rel="noreferrer"
-              class="flex items-center gap-4 p-4 w-1/2 rounded-xl bg-[#333636] border border-white/10 hover:border-[#068a8a]"
+              class="flex items-center gap-4 p-4 md:w-1/2 rounded-xl bg-[#333636] border border-white/10 hover:border-[#068a8a]"
             >
               <div class="flex items-center justify-center">
                 <FaBrandsGithub size={64} />
@@ -41,7 +41,7 @@ export default function Contacts() {
               href="https://x.com/_bitabyte/"
               target="_blank"
               rel="noreferrer"
-              class="flex items-center gap-4 p-4 w-1/2 rounded-xl bg-[#333636] border border-white/10 hover:border-[#068a8a]"
+              class="flex items-center gap-4 p-4 md:w-1/2 rounded-xl bg-[#333636] border border-white/10 hover:border-[#068a8a]"
             >
               <div class="flex items-center justify-center">
                 <FaBrandsXTwitter size={64} />
@@ -60,7 +60,7 @@ export default function Contacts() {
             href="https://discord.com/users/1131197299297636404"
             target="_blank"
             rel="noreferrer"
-            class="flex items-center gap-4 p-4 w-1/2 rounded-xl bg-[#333636] border border-white/10 hover:border-[#068a8a]"
+            class="flex items-center gap-4 p-4 md:w-1/2 rounded-xl bg-[#333636] border border-white/10 hover:border-[#068a8a]"
           >
             <div class="flex items-center justify-center">
               <FaBrandsDiscord size={64} />
