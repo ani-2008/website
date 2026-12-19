@@ -28,9 +28,9 @@ export default function Projects() {
       lang: "C",
     },
     {
-      name: "MyAlloc",
-      href: "https://github.com/ani-2008/myalloc",
-      desc: "A simple memory allocator built to learn malloc under-hood",
+      name: "Viz",
+      href: "https://github.com/ani-2008/Viz",
+      desc: "A music visualizer in C",
       star: 1,
       fork: 0,
       lang: "C",
